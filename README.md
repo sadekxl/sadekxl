@@ -9,6 +9,7 @@ I build practical software, explore new technologies, and enjoy turning ideas in
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadekxl)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/sadexl/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sadeklab)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadek.laboratory@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sadek_daghestani)
 [![SadekLab](https://img.shields.io/badge/SadekLab-833AB4?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sadeklabdev)
 
@@ -97,6 +98,7 @@ A SadekLab product and part of my ongoing journey building useful digital tools.
 | <img src="https://cdn.simpleicons.org/github/white" width="18" /> **GitHub** | [@sadekxl](https://github.com/sadekxl) |
 | <img src="https://cdn.simpleicons.org/reddit/FF4500" width="18" /> **Reddit** | [u/sadexl](https://www.reddit.com/user/sadexl/) |
 | <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="18" /> **Telegram** | [@sadeklab](https://t.me/sadeklab) |
+| <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" /> **Email** | [sadek.laboratory@gmail.com](mailto:sadek.laboratory@gmail.com) |
 | <img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" /> **Instagram** | [@sadek_daghestani](https://instagram.com/sadek_daghestani) |
 | <img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" /> **SadekLab** | [@sadeklabdev](https://instagram.com/sadeklabdev) |
 
